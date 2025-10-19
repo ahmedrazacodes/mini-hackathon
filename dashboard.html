@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PitchCraft</title>
+    <link rel="stylesheet" href="styles/dashboard.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <!-- Mobile menu toggle -->
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <main class="main-content">
+      
+      
+      
+      <section class="input-container">
+        <div class="input-wrapper">
+          <textarea
+            class="message-input"
+            id="messageInput"
+            placeholder="Describe your startup idea or ask for help..."
+            rows="1"
+            ></textarea>
+          <button class="send-button" id="sendButton">
+            <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            >
+            <path
+            d="M22 2L11 13"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            />
+            <path
+            d="M22 2L15 22L11 13L2 9L22 2Z"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+      <!-- <button>Log Out</button> -->
+        <div class="message-container"></div>
+        </section>
+
+
+        <!-- Welcome Screen -->
+  <section class="chat-container" id="welcomeScreen">
+    <div class="welcome-container">
+      <h1 class="welcome-title">PitchCraft</h1>
+      <p class="welcome-subtitle">Let's turn your thought into a startup pitch!</p>
+    </div>
+    
+  </section>
+      </main>
+      
+    <script src="scripts/dashboard.js" type="module"></script>
+  </body>
+</html>
